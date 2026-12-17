@@ -25,7 +25,7 @@
 
 </div>
 
-Olá! Sou **Mayne Zardo Moretti**, estudante do 2º ano do Ensino Médio no **SESI 101** e aluna do curso Técnico em Desenvolvimento de Sistemas no **SENAI de Americana**.
+Olá! Sou **Mayne Zardo Moretti**, estudante do 3º ano do Ensino Médio no **SESI 101** e aluna do curso Técnico em Desenvolvimento de Sistemas no **SENAI de Americana**.
 
 Atualmente, estou aprendendo sobre **desenvolvimento Back-End, linguagens de marcação e estilização**, além de **bancos de dados** e outras tecnologias utilizadas no desenvolvimento de aplicações.
 
